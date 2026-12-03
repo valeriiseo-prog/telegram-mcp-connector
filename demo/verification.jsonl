@@ -1,0 +1,15 @@
+{"at_utc":"2026-12-03T12:36:47.587566+00:00","scope":"telegram_test_group","check":"mcp_stdio_discovery","tool_count":6}
+{"at_utc":"2026-12-03T12:36:47.867752+00:00","scope":"telegram_test_group","check":"initial_sync","new_messages":10,"chats_scanned":1}
+{"at_utc":"2026-12-03T12:36:47.967557+00:00","scope":"telegram_test_group","check":"unchanged_repeat","new_messages":0}
+{"at_utc":"2026-12-03T12:37:54.970315+00:00","scope":"telegram_test_group","check":"incremental_sync","before":10,"after":11,"fresh_messages":1}
+{"at_utc":"2026-12-03T12:41:20.025413+00:00","scope":"telegram_test_group","check":"confirmed_send_and_exact_readback","sent_once":true,"exact_text_match":true}
+{"at_utc":"2026-12-03T12:43:21.035181+00:00","scope":"telegram_test_group","check":"openrouter_summary_sync","status":"ok","new_messages":1,"processed_messages":12,"pending_messages":0,"summary_updates":1}
+{"at_utc":"2026-12-03T13:10:57.551268+00:00","scope":"telegram_test_group","check":"scheduled_sync","status":"ok","source":"scheduled","new_messages":3,"total_message_rows":15,"duplicate_keys":0,"new_summary_revisions":{"2026-12-03":2},"pending_messages":0,"manual_sync_calls":0}
+{"at_utc":"2026-12-03T14:10:26.872341+00:00","scope":"telegram_test_dm","check":"initial_checkpoint_sync","status":"partial","new_messages":5,"total_message_rows":5,"duplicate_keys":0,"pending_messages":1,"approved_snapshot_bounded":true,"errors":["summary_schema_invalid"]}
+{"at_utc":"2026-12-03T14:12:29.480043+00:00","scope":"telegram_test_dm","check":"bounded_mcp_read","approved_digest_messages":5}
+{"at_utc":"2026-12-03T14:12:34.943457+00:00","scope":"telegram_test_dm","check":"openrouter_summary_recovery","status":"ok","new_messages":0,"processed_messages":1,"summary_updates":1,"total_message_rows":5,"duplicate_keys":0,"pending_messages":0,"dates_summarized":4}
+{"at_utc":"2026-12-03T14:12:34.950042+00:00","scope":"telegram_test_dm","check":"sqlite_summary_read_via_mcp","local_date":"2026-11-01","revision":1}
+{"at_utc":"2026-12-03T14:12:34.955149+00:00","scope":"telegram_test_dm","check":"sqlite_summary_read_via_mcp","local_date":"2026-11-02","revision":1}
+{"at_utc":"2026-12-03T14:12:34.960037+00:00","scope":"telegram_test_dm","check":"sqlite_summary_read_via_mcp","local_date":"2026-11-03","revision":1}
+{"at_utc":"2026-12-03T14:12:34.964983+00:00","scope":"telegram_test_dm","check":"sqlite_summary_read_via_mcp","local_date":"2026-11-08","revision":1}
+{"at_utc":"2026-12-03T14:12:34.984221+00:00","scope":"telegram_test_dm","check":"unchanged_repeat","status":"ok","new_messages":0,"total_message_rows":5,"duplicate_keys":0,"summary_updates":0,"pending_messages":0}

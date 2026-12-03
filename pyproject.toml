@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools==80.10.2"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "telegram-mcp-connector"
+version = "0.1.0"
+description = "Telegram MCP connector with durable synchronization and daily summaries"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "Telethon==1.45.0",
+    "mcp==1.26.0",
+    "httpx==0.28.1",
+    "anyio==4.16.0",
+    "pydantic==2.14.3",
+    "python-dotenv==1.2.4",
+    "filelock==3.25.2",
+    "qrcode==8.2",
+    "tzdata==2025.3",
+]
+
+[project.optional-dependencies]
+test = ["pytest==9.2.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
